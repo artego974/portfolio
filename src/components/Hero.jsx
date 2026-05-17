@@ -45,17 +45,7 @@ export default function Hero() {
       </span>
 
       <Reveal>
-        {/* ── Badges disponibilidade (Mobile) ── */}
-        <div className="flex md:hidden flex-wrap items-center justify-center gap-2 mb-4">
-          <span className="badge badge--vibrant-green" style={{ borderRadius: 16 }}>
-            <span className="badge__dot pulse-green" style={{ background: "#00ff00" }} />
-            DISPONÍVEL ESTÁGIO
-          </span>
-          <span className="badge badge--vibrant-green" style={{ borderRadius: 16 }}>
-            <span className="badge__dot pulse-green" style={{ background: "#00ff00" }} />
-            DISPONÍVEL FREELA
-          </span>
-        </div>
+        
 
         {/* ── Eyebrow ── */}
         <div className="flex items-center justify-center gap-3 mb-3 sm:mb-4">

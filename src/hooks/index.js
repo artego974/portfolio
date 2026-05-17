@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { CONFIG } from "../data/config";
+import { CONFIG } from "../data/Config";
 
 // ── Detecta se elemento entrou no viewport ───────────────────────────────────
 export function useInView(threshold = 0.12) {
